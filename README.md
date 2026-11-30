@@ -8,6 +8,29 @@
   <img src="https://64.media.tumblr.com/d8c5bd690301fd19fcf4718f4141c6b3/6e6ba9447e5c7203-fe/s250x400/21bbe4184cc1a554f685a1843b49649c55963628.gifv" width="100" />
 <h5 align="center">
   ${\textsf{\color{#b82c5b}hello,}}$ ${\textsf{\color{#c73666}welcome}}$ ${\textsf{\color{#c2467c}to}}$ ${\textsf{\color{#b82c5b}my}}$ ${\textsf{\color{#c73666}git}}$ ${\textsf{\color{#c2467c}hub}}$
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center">
+        <br>
+        <details>
+          <summary>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<samp>Nominations</samp>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</summary>
+          <br>
+          <p align="left">
+            <samp>@marvelous-pt</samp>
+          </p>
+        </details>
+        <br>
+      </td>
+    </tr>
+  </table>
+</div>
+
+
+
+
+
   
 <h5 align="center">
   <img src="https://files.catbox.moe/xgpdfj.png" width="300" />
