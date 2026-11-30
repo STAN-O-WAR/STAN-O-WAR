@@ -13,7 +13,7 @@
       <td align="center">
         <br>
       <details>
-          <summary>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<samp>Nominations</samp>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</summary>
+          <summary>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<samp>Nomination</samp>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</summary>
           <br>
           <p align="center">
             <samp>@marvelous-pt</samp>
